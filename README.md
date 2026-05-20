@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Merhaba, Ben [Adın Soyadın] 👋</h1>
-  <h3>Yazılım Mühendisliği Öğrencisi & Full-Stack Mobil Geliştirici</h3>
+  <h1>Merhaba, Ben Kalender Öngören 👋</h1>
+  <h3>Bilgisayar Programcılığı Öğrencisi & Full-Stack Mobil Geliştirici</h3>
 </div>
 
 ---
